@@ -18,6 +18,15 @@ Implemented behavior:
 
 `cd` cannot be an external program because it must change the current working directory of the shell process itself. If `cd` ran as a separate process, only that child would move directories and the shell would stay where it was.
 
+## Platform requirements
+
+`minish` is a Unix shell and requires a Unix-like environment to run external commands effectively. On Windows, use:
+
+- **WSL 2** (Windows Subsystem for Linux) - recommended
+- **Git Bash** or other POSIX-compatible shell environment
+
+The Rust build itself works on any platform; the shell's behavior depends on the availability of Unix utilities like `ls`, `grep`, `sort`, etc.
+
 ## Usage
 
 Start the interactive shell with:
