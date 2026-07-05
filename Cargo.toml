@@ -2,5 +2,12 @@
 name = "minish"
 version = "0.1.0"
 edition = "2021"
+description = "A small Unix shell written in Rust using only the standard library."
+license = "MIT"
 
-[dependencies]
+[[bin]]
+name = "minish"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
