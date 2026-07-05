@@ -50,7 +50,7 @@ flowchart LR
     D --> E["exit status (i32)"]
 
     style pure fill:#eef6ff,stroke:#4a7fc9,stroke-width:1px
-    style D fill:#fff3e0,stroke:#d98324,stroke-width:2px
+    style D fill:#f,stroke:#d98324,stroke-width:2px
 ```
 
 - **`lexer.rs`** and **`parser.rs`** are pure functions: `&str` in,
